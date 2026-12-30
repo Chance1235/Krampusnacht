@@ -1,0 +1,7 @@
+local part = script.Parent
+
+while true do
+    part.CFrame *= CFrame.Angles(0, math.rad(3), 0)
+    part.Color = Color3.fromHSV((tick() % 5) / 5, 1, 1)
+    task.wait(0.03)
+end
